@@ -7,3 +7,15 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+require 'faker'
+
+puts "Seeding products..."
+# In a loop user Faker to generate 676 new products.
+676.times do
+  # Create a product
+  Product.create(
+    title: Faker::Commerce.product_name,
+    price: Faker::Commerce.price(range: 10..100),
+    stock_quantity: Faker::Number.between(from: 1, to: 100)
+  )
+end
