@@ -22,7 +22,7 @@ products.each do |row|
   category = Category.find_or_create_by(name: row['category'])
 
   Product.create!(
-    name: row['name'],
+    title: row['name'],
     price: row['price'],
     description: row['description'],
     stock_quantity: row['stock quantity'],
