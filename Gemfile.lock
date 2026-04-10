@@ -1,9 +1,9 @@
 GIT
   remote: https://github.com/stympy/faker.git
-  revision: a3624a83820e9824334ca18d2033c6fbda645923
+  revision: 66fb4d16a17d5104451cedf69e1801a911a025ac
   branch: main
   specs:
-    faker (3.6.0)
+    faker (3.6.1)
       i18n (>= 1.8.11, < 2)
 
 GEM
